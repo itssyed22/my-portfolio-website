@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Abdullah — AI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-glow"></div>
+
+  <!-- NOISE OVERLAY -->
+  <canvas id="noise-canvas"></canvas>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <div class="loader-text"><span id="loader-pct">0</span><span class="loader-sym">%</span></div>
+      <div class="loader-label">Initializing portfolio_v1.0</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-left">
+      <span class="nav-logo">SA<span class="blink-cursor">_</span></span>
+    </div>
+    <ul class="nav-center">
+      <li><a href="#work" data-text="Work">Work</a></li>
+      <li><a href="#about" data-text="About">About</a></li>
+      <li><a href="#skills" data-text="Skills">Skills</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="nav-status"><span class="status-dot"></span>Available for work</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-top-label">
+      <span class="mono">[001]</span>
+      <span class="mono">Karachi, PK — 2026</span>
+    </div>
+    <div class="hero-main">
+      <div class="hero-title-wrap">
+        <div class="hero-pre mono">AI Developer &amp; Frontend Engineer</div>
+        <h1 class="hero-title">
+          <span class="ht-line" data-word="Syed">Syed</span>
+          <span class="ht-line accent-line" data-word="Abdullah.">Abdullah.</span>
+        </h1>
+        <div class="hero-sub-row">
+          <div class="hero-desc">
+            I build <em>intelligent systems</em> and ship production-ready AI applications.
+            From LLM pipelines to sleek frontends — I close the gap between idea and deployment.
+          </div>
+          <div class="hero-cta-group">
+            <a href="#work" class="cta-primary">
+              <span>See My Work</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="mailto:syedabdullah56780@gmail.com" class="cta-secondary">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottom-row">
+      <div class="hero-scroll-cue">
+        <div class="scroll-wheel"><div class="scroll-wheel-inner"></div></div>
+        <span class="mono tiny">scroll</span>
+      </div>
+      <div class="hero-stack-chips">
+        <span class="chip">Groq AI</span>
+        <span class="chip">LangChain</span>
+        <span class="chip">Python</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">MS SQL</span>
+        <span class="chip">Streamlit</span>
+      </div>
+    </div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>AI Development</span><span class="mx-dot">✦</span>
+        <span>LangChain</span><span class="mx-dot">✦</span>
+        <span>Groq AI</span><span class="mx-dot">✦</span>
+        <span>LLaMA 3.3</span><span class="mx-dot">✦</span>
+        <span>Python</span><span class="mx-dot">✦</span>
+        <span>JavaScript</span><span class="mx-dot">✦</span>
+        <span>HTML &amp; CSS</span><span class="mx-dot">✦</span>
+        <span>MS SQL Server</span><span class="mx-dot">✦</span>
+        <span>REST APIs</span><span class="mx-dot">✦</span>
+        <span>Streamlit</span><span class="mx-dot">✦</span>
+        <span>Netlify</span><span class="mx-dot">✦</span>
+        <span>Vercel</span><span class="mx-dot">✦</span>
+        <span>Git &amp; GitHub</span><span class="mx-dot">✦</span>
+        <span>Canva Design</span><span class="mx-dot">✦</span>
+        <span>AI Development</span><span class="mx-dot">✦</span>
+        <span>LangChain</span><span class="mx-dot">✦</span>
+        <span>Groq AI</span><span class="mx-dot">✦</span>
+        <span>LLaMA 3.3</span><span class="mx-dot">✦</span>
+        <span>Python</span><span class="mx-dot">✦</span>
+        <span>JavaScript</span><span class="mx-dot">✦</span>
+        <span>HTML &amp; CSS</span><span class="mx-dot">✦</span>
+        <span>MS SQL Server</span><span class="mx-dot">✦</span>
+        <span>REST APIs</span><span class="mx-dot">✦</span>
+        <span>Streamlit</span><span class="mx-dot">✦</span>
+        <span>Netlify</span><span class="mx-dot">✦</span>
+        <span>Vercel</span><span class="mx-dot">✦</span>
+        <span>Git &amp; GitHub</span><span class="mx-dot">✦</span>
+        <span>Canva Design</span><span class="mx-dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="section-header">
+      <div class="sec-eyebrow mono">Selected Projects</div>
+      <h2 class="sec-heading">What I've<br/><span class="accent">Shipped</span></h2>
+    </div>
+    <div class="projects-container">
+
+      <article class="proj-card" data-index="01">
+        <div class="proj-card-inner">
+          <div class="proj-left">
+            <div class="proj-meta">
+              <span class="proj-num mono">01</span>
+              <span class="proj-year mono">2026</span>
+            </div>
+            <h3 class="proj-title">AgentBot</h3>
+            <p class="proj-tagline">AI Chatbot SaaS — Dental Clinic</p>
+            <p class="proj-desc">Full-stack AI chatbot built and deployed for a dental clinic. Integrates Groq AI with LLaMA 3.3 for intelligent conversation and automatic appointment booking. Features a live admin dashboard backed by MS SQL Server for real-time data management.</p>
+            <div class="proj-tags">
+              <span>JavaScript</span><span>Groq AI</span><span>LLaMA 3.3</span><span>MS SQL</span><span>REST API</span><span>Netlify</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://poetic-cendol-a5b7b9.netlify.app" target="_blank" class="proj-link-btn">
+                Live Demo
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+              <a href="https://github.com/itssyed22" target="_blank" class="proj-link-ghost">GitHub →</a>
+            </div>
+          </div>
+          <div class="proj-right">
+            <div class="proj-visual">
+              <div class="pv-terminal">
+                <div class="pv-term-bar">
+                  <span class="tb-dot red"></span><span class="tb-dot yellow"></span><span class="tb-dot green"></span>
+                  <span class="tb-title mono">agentbot.js</span>
+                </div>
+                <div class="pv-term-body mono">
+                  <div class="term-line"><span class="t-prompt">$</span> node agentbot.js</div>
+                  <div class="term-line t-success">✓ Groq AI connected</div>
+                  <div class="term-line t-success">✓ MS SQL database ready</div>
+                  <div class="term-line t-success">✓ Booking engine online</div>
+                  <div class="term-line t-info">→ Agent listening on :3000</div>
+                  <div class="term-line t-dim">User: "Book me for Thursday 3pm"</div>
+                  <div class="term-line t-accent">AI: "Confirmed! Dr. Ahmed, Thu 3PM ✓"</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card" data-index="02">
+        <div class="proj-card-inner">
+          <div class="proj-left">
+            <div class="proj-meta">
+              <span class="proj-num mono">02</span>
+              <span class="proj-year mono">2026</span>
+            </div>
+            <h3 class="proj-title">TruthLens</h3>
+            <p class="proj-tagline">AI Fake News Detection Agent</p>
+            <p class="proj-desc">Multi-agent AI system that analyzes news headlines in real-time. Performs live web search to cross-check evidence and assigns a credibility score from 0 to 100, returning verdicts: TRUE, MISLEADING, FALSE, or UNVERIFIED — with source citations.</p>
+            <div class="proj-tags">
+              <span>Python</span><span>LangChain</span><span>Groq API</span><span>Streamlit</span><span>Tavily</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/itssyed22/Truthlens" target="_blank" class="proj-link-btn">
+                View on GitHub
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="proj-right">
+            <div class="proj-visual">
+              <div class="pv-score-ui">
+                <div class="pv-score-label mono">Credibility Score</div>
+                <div class="pv-score-ring">
+                  <svg viewBox="0 0 120 120" class="score-svg">
+                    <circle cx="60" cy="60" r="50" class="ring-bg"/>
+                    <circle cx="60" cy="60" r="50" class="ring-fill" id="scoreRing"/>
+                  </svg>
+                  <div class="score-center">
+                    <span class="score-num mono" id="scoreNum">0</span>
+                    <span class="score-unit mono">/100</span>
+                  </div>
+                </div>
+                <div class="pv-verdict" id="verdictBadge">ANALYZING...</div>
+                <div class="pv-chips">
+                  <div class="pv-chip mono">✓ Web searched</div>
+                  <div class="pv-chip mono">✓ Sources verified</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="sec-eyebrow mono">About Me</div>
+        <h2 class="sec-heading">Builder.<br/><span class="accent">Not just</span><br/>a student.</h2>
+      </div>
+      <div class="about-right">
+        <p class="about-body">I'm <strong>Syed Abdullah</strong>, a Computer Engineering undergraduate at <strong>Sir Syed University of Engineering &amp; Technology, Karachi</strong>. While most students study frameworks in theory — I build with them in production.</p>
+        <p class="about-body">My expertise sits at the intersection of <strong>AI engineering</strong> and <strong>frontend development</strong>. I've built multi-agent LLM systems, connected real-time databases, and deployed applications that real users actually use.</p>
+        <p class="about-body">Outside of code, I'm an advanced <strong>Canva designer</strong> with years of visual content experience — which means my projects don't just work, they look good too.</p>
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="ac-icon">🎓</div>
+            <div>
+              <div class="ac-title">Sir Syed University</div>
+              <div class="ac-sub mono">B.E. Computer Engineering · 2023–Present</div>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="ac-icon">⚡</div>
+            <div>
+              <div class="ac-title">Saylani SMIT</div>
+              <div class="ac-sub mono">Web &amp; Mobile Development · 2023</div>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="ac-icon">🎨</div>
+            <div>
+              <div class="ac-title">Visual Design</div>
+              <div class="ac-sub mono">Canva Expert · 10+ clients served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section-header centered">
+      <div class="sec-eyebrow mono">Technical Skills</div>
+      <h2 class="sec-heading">My <span class="accent">Stack</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-block" data-delay="0">
+        <div class="sb-header">
+          <span class="sb-icon">⟨/⟩</span>
+          <span class="sb-title">Languages</span>
+        </div>
+        <ul class="sb-list">
+          <li><span class="skill-name">HTML &amp; CSS</span><div class="skill-bar"><div class="skill-fill" data-w="92"></div></div></li>
+          <li><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></li>
+          <li><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></li>
+          <li><span class="skill-name">Java</span><div class="skill-bar"><div class="skill-fill" data-w="60"></div></div></li>
+        </ul>
+      </div>
+      <div class="skill-block" data-delay="120">
+        <div class="sb-header">
+          <span class="sb-icon">🤖</span>
+          <span class="sb-title">AI &amp; Backend</span>
+        </div>
+        <ul class="sb-list">
+          <li><span class="skill-name">Groq AI</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+          <li><span class="skill-name">LangChain</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></li>
+          <li><span class="skill-name">MS SQL Server</span><div class="skill-bar"><div class="skill-fill" data-w="72"></div></div></li>
+          <li><span class="skill-name">REST APIs</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+        </ul>
+      </div>
+      <div class="skill-block" data-delay="240">
+        <div class="sb-header">
+          <span class="sb-icon">🛠</span>
+          <span class="sb-title">Tools &amp; Platforms</span>
+        </div>
+        <ul class="sb-list">
+          <li><span class="skill-name">Git &amp; GitHub</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></li>
+          <li><span class="skill-name">Streamlit</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+          <li><span class="skill-name">Vercel / Netlify</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+          <li><span class="skill-name">Canva</span><div class="skill-bar"><div class="skill-fill" data-w="95"></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <div class="sec-eyebrow mono">Get In Touch</div>
+        <h2 class="contact-heading">Have a project<br/>in mind? <span class="accent">Let's</span><br/>talk.</h2>
+        <p class="contact-body">Open to AI development projects, frontend work, and creative collaborations. Based in Karachi — available globally.</p>
+        <a href="mailto:syedabdullah56780@gmail.com" class="contact-cta">
+          <span>syedabdullah56780@gmail.com</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="contact-right">
+        <div class="contact-links-box">
+          <a href="mailto:syedabdullah56780@gmail.com" class="clink-row">
+            <div class="clink-icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            </div>
+            <div class="clink-text">
+              <div class="clink-label mono">Email</div>
+              <div class="clink-val">syedabdullah56780@gmail.com</div>
+            </div>
+            <div class="clink-arrow">→</div>
+          </a>
+          <a href="https://github.com/itssyed22" target="_blank" class="clink-row">
+            <div class="clink-icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </div>
+            <div class="clink-text">
+              <div class="clink-label mono">GitHub</div>
+              <div class="clink-val">github.com/itssyed22</div>
+            </div>
+            <div class="clink-arrow">→</div>
+          </a>
+          <a href="tel:+923273733758" class="clink-row">
+            <div class="clink-icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="clink-text">
+              <div class="clink-label mono">Phone</div>
+              <div class="clink-val">+92 327 3733758</div>
+            </div>
+            <div class="clink-arrow">→</div>
+          </a>
+          <div class="clink-row no-hover">
+            <div class="clink-icon-wrap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="clink-text">
+              <div class="clink-label mono">Location</div>
+              <div class="clink-val">Karachi, Pakistan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-left mono">© 2026 Syed Abdullah</div>
+      <div class="footer-center"><span class="footer-logo">SA<span class="blink-cursor">_</span></span></div>
+      <div class="footer-right mono">AI Dev · Frontend · Design</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
